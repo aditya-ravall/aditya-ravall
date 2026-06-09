@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 ## Hi there 👋<br><br>I'm Aditya Raval, a BCA Cyber Security student focused on cybersecurity, software development, and modern web technologies.<br><br>I build projects that combine security, functionality, and clean user experience while continuously expanding my knowledge of ethical hacking, programming, and digital systems. My goal is to grow into a skilled cybersecurity professional who can create secure and meaningful technology solutions.
 
 
